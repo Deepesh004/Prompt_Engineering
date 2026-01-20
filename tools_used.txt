@@ -1,0 +1,7 @@
+Tools and Models Used
+
+- ChatGPT (GPT-5.2) for prompt drafting, testing, and iteration
+- VS Code for writing markdown and JSON files
+- Manual evaluation and scoring using a custom rubric
+
+AI tools were used transparently and documented as required.
